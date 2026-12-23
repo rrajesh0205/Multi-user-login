@@ -65,7 +65,7 @@
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">
-          Rajesh Ramamoorthy
+          {{ user.first_name|title}} {{user.last_name|title}}
           </a>
           <p class="footer-colophon">
             A personal writing journal by Rajesh Ramamoorthy. <br>
@@ -95,7 +95,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 Written by Rajesh Ramamoorthy · Free template by uiCookies</p>
+        <p>© 2026 Written by {{ user.first_name|title}} {{user.last_name|title}} · Free template by uiCookies</p>
         <a class="to-top" href="#siteHeader">Back to top
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
             stroke-linejoin="round" aria-hidden="true">

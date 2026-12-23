@@ -48,7 +48,7 @@
     <aside class="author-box" aria-label="About the author">
       <div>
         <span class="eyebrow">Written by</span>
-        <h3>Rajesh Ramamoorthy</h3>
+        <h3>{{ user.first_name|title}} {{user.last_name|title}}</h3>
         <p>Posted on &nbsp; : {{ article.created_at }}</p>
         <p>Updated on : {{ article.updated_at }}</p>
         <a class="textlink" href='reading'>More posts...

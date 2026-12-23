@@ -62,3 +62,6 @@ class ArticleAboutView(ListView):
 class ArticleReadingView(ListView):
     model = Article
     template_name = 'reading.html'
+
+    def get_queryset(self):
+        return Article.objects.filter(author=self.request.user)
